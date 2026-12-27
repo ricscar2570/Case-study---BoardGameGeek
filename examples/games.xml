@@ -1,0 +1,7 @@
+<items>
+  <item type="boardgame" id="101">
+    <name type="primary" value="Moon Orchard"/>
+    <link type="boardgamedesigner" value="Monteluna, Ada"/>
+    <link type="boardgamepublisher" id="1"/>
+  </item>
+</items>

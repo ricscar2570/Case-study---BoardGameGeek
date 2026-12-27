@@ -1,0 +1,3 @@
+{"games": 10000000, "edges": 20000000, "mismatches": 0, "groups": 100000, "load_s": 3.2158, "validation_s": 14.1715, "query_s": [2.2018, 2.2074, 2.3313], "median_s": 2.2074, "max_rss_kib": 1226960}
+{"games": 10000000, "edges": 20000000, "mismatches": 0, "groups": 100000, "load_s": 2.4558, "validation_s": 13.1558, "query_s": [2.7412, 2.4473, 2.0211], "median_s": 2.4473, "max_rss_kib": 1271240}
+{"games": 10000000, "edges": 20000000, "mismatches": 0, "groups": 100000, "load_s": 3.2377, "validation_s": 13.9323, "query_s": [1.9983, 1.9132, 1.8395], "median_s": 1.9132, "max_rss_kib": 1345956}
